@@ -1,18 +1,209 @@
-<h1 align="center">Hi 👋, I'm Mohanad Abdallah</h1>
-<h3 align="center">A passionate Mobile developer from Egypt</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mohanadabdallah-mv&label=Profile%20views&color=0e75b6&style=flat" alt="mohanadabdallah-mv" /> </p>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:09090b,45:0c2461,100:0284c7&text=MOHANAD%20ABDALLAH&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=MOBILE%20DEVELOPER%20%7C%20FLUTTER%20ENGINEER&descSize=17&descAlignY=60&animation=fadeIn" width="100%" />
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mohanadabdallah-mv" alt="mohanadabdallah-mv" /></a> </p>
+<br/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/mohanad-abdalla2001/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mohanad-abdalla2001/" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/22812671/mohanad-abdallah" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="22812671/mohanad-abdallah" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/profile/mohanad200111" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="profile/mohanad200111" height="30" width="40" /></a>
-</p>
+<a href="https://github.com/mohanadabdallah-mv">
+<img src="https://img.shields.io/badge/GitHub-Follow-0284C7?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://linkedin.com/in/mohanad-abdalla2001/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-18181B?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://stackoverflow.com/users/22812671/mohanad-abdallah">
+<img src="https://img.shields.io/badge/Stack%20Overflow-Profile-0284C7?style=for-the-badge&logo=stackoverflow&logoColor=white"/>
+</a>
+<a href="https://www.hackerrank.com/profile/mohanad200111">
+<img src="https://img.shields.io/badge/HackerRank-Profile-18181B?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+</a>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+<br/><br/>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=mohanadabdallah-mv&show_icons=true&locale=en&layout=compact" alt="mohanadabdallah-mv" /></p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Cross-Platform+Mobile+%26+Desktop+Apps;Flutter+%7C+Dart+%7C+Clean+Architecture;Firebase+%7C+GraphQL+%7C+Native+Android+(Kotlin);Turning+Complex+Ideas+Into+Smooth+User+Experiences" />
+
+<br/>
+
+📍 **Egypt** &nbsp; · &nbsp; **3+ Years of Experience** &nbsp; · &nbsp; ![Profile Views](https://komarev.com/ghpvc/?username=mohanadabdallah-mv&label=Views&color=0284C7&style=flat-square)
+
+</div>
+
+---
+
+<h2 align="center">01 · ABOUT ME</h2>
+
+I'm a passionate **Mobile Application Developer** from **Egypt** with 3+ years of professional experience designing, building, and deploying cross-platform applications for **Android, iOS, and Desktop**.
+
+Specialized in **Flutter & Dart**, with strong hands-on experience in **Feature-First Clean Architecture**, state management, **Firebase**, **REST & GraphQL APIs**, payment gateway integrations, and native Android development with **Kotlin**.
+
+I've contributed to the official **Flutter open-source ecosystem (`flutter/packages`)**, delivered commercial ERP, HR, and consumer apps across **Egypt and Saudi Arabia**, and published production apps on both the **Google Play Store** and **Apple App Store**.
+
+-  Building high-performance cross-platform mobile and desktop applications with **Flutter**.
+-  Enforcing **Clean Architecture**, modular design, and localized **RTL/LTR** interfaces.
+-  Contributing to the official **Flutter Open-Source** ecosystem (`flutter/packages`).
+-  Integrating **Firebase**, **GraphQL**, **REST APIs**, **Meta SDK**, **Google Maps**, **WebRTC**, and payment gateways (**Stripe, PayPal, PayMob, Hyperpay, Mada, Apple Pay**).
+-  Integrating **AI features** (LLM models, chatbots, and Text-to-Speech) into mobile applications, alongside separate interests in **Python & Data Science**.
+
+---
+
+<h2 align="center">02 · TECH STACK</h2>
+
+<div align="center">
+
+### Mobile & Cross-Platform Engineering
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio&theme=dark" />
+
+`Flutter` · `Dart` · `Kotlin` · `Clean Architecture` · `BLoC / Cubit` · `Provider` · `FVM` · `Platform Channels` · `RTL/LTR Localization`
+
+### APIs, Realtime & Data
+
+<img src="https://skillicons.dev/icons?i=firebase,graphql,postman&theme=dark" />
+
+`Firebase` · `GraphQL` · `REST APIs` · `SQL` · `Postman` · `WebRTC` · `Push Notifications`
+
+### Python & Data Science (Separate Domain)
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow&theme=dark" />
+
+`Python` · `Pandas` · `Scikit-Learn` · `TensorFlow`
+
+### Tools, Scripting & Version Control
+
+<img src="https://skillicons.dev/icons?i=git,github,figma&theme=dark" />
+
+`Git` · `GitHub` · `Figma` · `Google Apps Script` · `CI/CD` · `Google Play Console` · `App Store Connect`
+
+### Integrations & Payment Gateways
+
+`Meta SDK` · `Stripe` · `PayPal` · `PayMob` · `Hyperpay` · `Mada` · `Apple Pay` · `Google Maps SDK` · `QR Scanning` · `RTSP / DVR Streaming`
+
+</div>
+
+---
+
+<h2 align="center">03 · PROFESSIONAL IMPACT</h2>
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="25%">
+<h1>3+</h1>
+<strong>Years</strong>
+<br/>Flutter Experience
+</td>
+<td align="center" width="25%">
+<h1>Multi</h1>
+<strong>Platforms</strong>
+<br/>Android · iOS · Desktop
+</td>
+<td align="center" width="25%">
+<h1>Live</h1>
+<strong>Stores</strong>
+<br/>Google Play & App Store
+</td>
+<td align="center" width="25%">
+<h1>OSS</h1>
+<strong>Open-Source</strong>
+<br/>flutter/packages
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<h2 align="center">04 · PROFESSIONAL JOURNEY</h2>
+
+### Mobile Application Developer · AsconERP
+
+<sub>Egypt · Current</sub>
+
+- Developing cross-platform **Flutter** applications across mobile and desktop platforms for ERP, inventory management, and HR workflows.
+- Implementing multi-branch tracking, role-based employee permissions, and real-time office camera monitoring.
+
+### Freelance Mobile Developer · Upwork
+
+<sub>Remote (Egypt & Saudi Arabia) · Ongoing</sub>
+
+- Delivered end-to-end commercial **Flutter** applications published on the **Google Play Store** and **Apple App Store**.
+- Integrated **Firebase**, **GraphQL**, **REST APIs**, **Meta SDK**, **Google Maps**, **WebRTC** voice/video calls, and multi-provider payment gateways (**Stripe, PayPal, Hyperpay, PayMob, Mada, Apple Pay**).
+- Built AI-powered mobile features including medical prescription summarization, chatbots, and Text-to-Speech.
+
+### Open-Source Contributor · Flutter Ecosystem
+
+<sub>GitHub (`flutter/packages` & `flutter/flutter`)</sub>
+
+- Contributed directly to the official Flutter framework ecosystem, landing `supportingTextPadding` customization support in `InputDecorator` and `InputDecorationTheme`.
+
+### Full-Time Software Developer
+
+<sub>May 2024 – April 2025</sub>
+
+- Designed, built, and maintained production mobile applications in an agile, full-time engineering environment.
+
+---
+
+<h2 align="center">05 · GITHUB ANALYTICS</h2>
+
+<div align="center">
+
+### LIVE GITHUB DASHBOARD
+
+<a href="https://gitshine.com/stats/mohanadabdallah-mv">
+<img src="https://gitshine.com/card/mohanadabdallah-mv?theme=dark" width="100%" alt="GitHub Statistics, Contributions, Languages and Streaks"/>
+</a>
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=mohanadabdallah-mv&show_icons=true&theme=tokyonight&layout=compact" alt="Top Languages" />
+
+<br/><br/>
+
+<a href="https://github.com/mohanadabdallah-mv">
+<img src="https://github.com/mohanadabdallah-mv.png" width="100" alt="Mohanad's GitHub avatar"/>
+</a>
+
+[View all repositories and contributions →](https://github.com/mohanadabdallah-mv?tab=repositories)
+
+</div>
+
+---
+
+<h2 align="center">06 · EDUCATION</h2>
+
+**B.Sc. in Computer and Data Science**
+
+---
+
+<h2 align="center">07 · LET'S CONNECT</h2>
+
+<div align="center">
+
+### HAVE AN INTERESTING PROJECT?
+
+**Let's build something seamless across mobile and desktop.**
+
+<br/>
+
+<a href="https://linkedin.com/in/mohanad-abdalla2001/">
+<img src="https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/mohanadabdallah-mv">
+<img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://stackoverflow.com/users/22812671/mohanad-abdallah">
+<img src="https://img.shields.io/badge/Stack%20Overflow-0284C7?style=for-the-badge&logo=stackoverflow&logoColor=white"/>
+</a>
+<a href="https://www.hackerrank.com/profile/mohanad200111">
+<img src="https://img.shields.io/badge/HackerRank-18181B?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,100:09090b&height=120&section=footer" width="100%"/>
+
+**DESIGN. ARCHITECT. DEPLOY.**
+
+</div>
