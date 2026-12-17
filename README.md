@@ -152,7 +152,7 @@ I've contributed to the official **Flutter open-source ecosystem (`flutter/packa
 ### LIVE GITHUB DASHBOARD
 
 <a href="https://gitshine.com/stats/mohanadabdallah-mv">
-<img src="https://gitshine.com/card/mohanadabdallah-mv?theme=dark" width="100%" alt="GitHub Statistics, Contributions, Languages and Streaks"/>
+<img src="https://gitshine.com/card/MohanadAbdallah-mv?theme=night&layout=wrapped" width="100%" alt="GitHub Statistics, Contributions, Languages and Streaks"/>
 </a>
 
 <br/>
@@ -160,6 +160,7 @@ I've contributed to the official **Flutter open-source ecosystem (`flutter/packa
 <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mohanadabdallah-mv&show_icons=true&theme=tokyonight&layout=compact" alt="Top Languages" />
 
 <br/><br/>
+[![MohanadAbdallah-mv's GitHub badges](https://gitshine.com/badges/MohanadAbdallah-mv)](https://gitshine.com/stats/MohanadAbdallah-mv#badges)
 
 <a href="https://github.com/mohanadabdallah-mv">
 <img src="https://github.com/mohanadabdallah-mv.png" width="100" alt="Mohanad's GitHub avatar"/>
